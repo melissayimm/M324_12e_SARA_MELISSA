@@ -1,0 +1,29 @@
+name: Dynamic Badge
+
+on:
+  workflow_dispatch:
+    inputs:
+      progress:
+        description: "Project progress"
+        required: true
+        default: "50%"
+        type: choice
+        options:
+          - "50%"
+          - "100%"
+
+permissions: {}
+
+jobs:
+  update-badge:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Update Badge
+        uses: schneegans/dynamic-badges-action@28b0fa8bdeb46170ac397105ece0c1fe58f68910
+        with:
+          auth: ${{ secrets.GIST_SECRET }}
+          gistID: 185fb3cb1a0a82586b9dc86fc4657452
+          filename: badge.json
+          label: Progress
+          message: ${{ inputs.progress }}
+          color: ${{ inputs.progress == '100%' && 'green' || 'yellow' }}
