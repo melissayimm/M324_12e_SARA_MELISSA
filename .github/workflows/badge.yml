@@ -22,7 +22,7 @@ jobs:
         uses: schneegans/dynamic-badges-action@28b0fa8bdeb46170ac397105ece0c1fe58f68910
         with:
           auth: ${{ secrets.GIST_SECRET }}
-          gistID: 185fb3cb1a0a82586b9dc86fc4657452
+          gistID: e0aa23adc50b8845cada7d378490f742
           filename: badge.json
           label: Progress
           message: ${{ inputs.progress }}
