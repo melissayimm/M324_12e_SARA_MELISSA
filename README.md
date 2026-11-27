@@ -1,6 +1,6 @@
 # Dynamic Badges Demo
 
-![Progress](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/melissayim27-afk/e0aa23adc50b8845cada7d378490f742/raw/badge.json)
+![Progress](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/melissayim27-afk/e0aa23adc50b8845cada7d378490f742/raw/badge.json&cacheSeconds=300)
 
 ## About
 
